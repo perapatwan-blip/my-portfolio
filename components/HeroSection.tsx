@@ -54,9 +54,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <div className="relative flex-shrink-0 z-10">
               <div className="avatar-glow-frame w-40 h-40 sm:w-48 sm:h-48 shadow-glow-red">
                 <img
-                  src={avatarUrl || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'}
+                  src={avatarUrl || '/profile.jpg'}
                   alt={lang === 'TH' ? t.heroName : t.heroEnName}
-                  className="relative z-10 w-full h-full object-cover rounded-[calc(2rem-3.5px)] bg-zinc-900 group-hover:scale-105 transition-transform duration-500"
+                  className="relative z-10 w-full h-full object-cover object-top rounded-[calc(2rem-3.5px)] bg-zinc-900 group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
 
